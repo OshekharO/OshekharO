@@ -30,6 +30,7 @@
 identity:
   name: Saksham Shekher (OshekharO)
   role: Developer, Data Enthusiast & AI Explorer
+  founder: NetVerse Digital Solutions
   location: India 🇮🇳
   education: Computer Science Student 🎓
 
